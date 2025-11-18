@@ -1,0 +1,98 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.title{
+    font-size: 20px;
+}
+body{
+    font-family: 'Outfit', sans-serif;
+    color: hsl(30, 10%, 34%);
+    display: grid;
+    justify-items: center;
+    background-color:  hsl(30, 54%, 90%);
+    margin: 100px 0 100px 0;
+    line-height: 1.5;
+}
+img{
+    width: 100%;
+    border-radius: 15px;
+}
+ol ::marker, ul ::marker{
+    color: hsl(14, 45%, 36%);
+}
+.container{
+    width: 640px;
+    background-color: white;
+    padding: 40px;
+    border-radius: 30px;
+}
+p{
+    line-height: 1.5;
+    font-size: 16px;
+    margin: 0 0 20px 0;
+}
+h1, h2{
+    font-family: "Young Serif";
+    font-weight: 400;
+    color: hsl(14, 45%, 36%);
+}
+h1{
+    margin: 15px 0 15px 0;
+}
+h2{
+    font-size: 26px;
+    margin: 20px 0 20px 0;
+}
+li{
+    margin-left: 30px;
+    margin-bottom: 10px;
+    padding-left: 20px;
+}
+.preparation{
+    background-color: hsl(330, 100%, 98%);
+    padding: 25px;
+    border-radius: 10px;
+}
+.preparation h3{
+    color: hsl(332, 51%, 32%);
+    font-weight: 600;
+}
+table{
+    border-collapse: separate;
+    width: 100%;
+}
+th{
+    color: hsl(14, 45%, 36%);
+    text-align: left;
+}
+span{
+    font-weight: 600;
+    color:  hsl(24, 5%, 18%);
+}
+.ingredients, .instructions{
+    border-bottom: 1px solid hsl(30, 54%, 90%);
+}
+table tr:not(:last-child) {
+    border-bottom: 1px solid hsl(30, 54%, 90%);
+}
+td, th{
+    padding: 10px 0 10px 0;
+     border-bottom: 1px solid hsl(30, 54%, 90%);
+}
+.yaya{
+    border-bottom: none;
+}
+
+@media (max-width: 639px){
+    .container{
+        width: 100%;
+        padding-top:0;
+    }
+    body{
+        margin: 0 0 0 0;
+    }
+    img{
+        border-radius: 0;
+    }
+}
